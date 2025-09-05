@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+ai_cli/__init__.py
+ai_cli/ai_client.py
+ai_cli/cli.py
+ai_cli/config.py
+ai_cli/detect.py
+ai_cli/history.py
+ai_cli/runner.py
+ai_cli/utils.py
+ai_cli.egg-info/PKG-INFO
+ai_cli.egg-info/SOURCES.txt
+ai_cli.egg-info/dependency_links.txt
+ai_cli.egg-info/entry_points.txt
+ai_cli.egg-info/requires.txt
+ai_cli.egg-info/top_level.txt

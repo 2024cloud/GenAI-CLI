@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-cli"
+version = "0.1.0"
+description = "LLM-powered CLI: natural language → Bash/PowerShell commands"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+# 👇 You can edit these fields
+authors = [
+    { name = "Pavan kumar Datti", email = "99pavan.dat@gmail.com" }
+]
+maintainers = [
+    { name = "Pavan kumar Datti", email = "99pavan.dat@gmail.com" }
+]
+
+keywords = ["cli", "devops", "openai", "bash", "powershell", "automation"]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Software Development :: Build Tools",
+    "Topic :: System :: Shells"
+]
+
+dependencies = [
+    "openai>=1.0.0",
+    "typer>=0.7.0",
+    "rich>=13.0.0",
+    "psutil>=5.9.0"
+]
+
+[project.scripts]
+ai = "ai_cli.cli:cli"
+
+
